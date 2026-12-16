@@ -1,0 +1,9 @@
+{
+  "name": "botern",
+  "description": "Search your authorized Botern teaching cases, projects, and academic presentations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Botern"
+  },
+  "homepage": "https://botern.com"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "botern": {
+      "type": "http",
+      "url": "https://api.botern.com/mcp"
+    }
+  }
+}
